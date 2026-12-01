@@ -1,5 +1,5 @@
 {
-    "version":  "2.0.96",
-    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.0.96/HPCONS-BIM-Setup-2.0.96.exe",
-    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.0.96.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Nut \"Cap thoat nuoc 3D\" (tab HPCONS-DESIGNS, panel Trien khai tong the). Chon file DWG / DXF mat bang thoat nuoc mua, thoat nuoc thai, cap nuoc. - Tu nhan tuyen cong / ong theo layer, ho ga va van / voi theo block; bang \"layer / block - vai tro\" sua duoc va luu lai cho du an sau. - Doc nhan duong kinh, do doc (D300,i=0.35%,L=24.0M) va cao do day cong (Dy-C:-0.850) de dat ong dung do doc, ho ga dung chieu sau. - File CAD ve 3 mat bang lech nhau (moi he mot ban sao mat bang): tu quy ve mot goc theo block ban nen chung. - Dung bang 3 family tham so dung lai duoc: HP-CTN-Ong (ong / cong rong, dat the..."
+    "version":  "2.0.97",
+    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.0.97/HPCONS-BIM-Setup-2.0.97.exe",
+    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.0.97.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Nut moi trong nhom \"San nen \u0026 Dia hinh\", ngay duoi \"Thuyet minh san nen\". - Chon mot Toposolid dia hinh hien trang, tick cac Toposolid thiet ke (moi cai la mot khu vuc san nen), nhap co o luoi (mac dinh 5 m). - Moi o luoi tao khoi dap (xanh) va / hoac khoi dao (do) nam giua mat hien trang va mat thiet ke, tach theo duong chenh cao bang 0. - Tung khoi co tham so SN_KhuVuc, SN_Loai, SN_SoHieuO, SN_DienTich, SN_KhoiLuong de loc va lap bang. - Tu tao 2 view 3D (co va khong co dia hinh hien trang trong suot), 2 mat cat qua tam va bang thong ke theo khu vuc, ten bat dau bang \"SN-3D - \"."
 }
