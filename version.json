@@ -1,5 +1,5 @@
 {
-    "version":  "2.0.97",
-    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.0.97/HPCONS-BIM-Setup-2.0.97.exe",
-    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.0.97.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Nut moi trong nhom \"San nen \u0026 Dia hinh\", ngay duoi \"Thuyet minh san nen\". - Chon mot Toposolid dia hinh hien trang, tick cac Toposolid thiet ke (moi cai la mot khu vuc san nen), nhap co o luoi (mac dinh 5 m). - Moi o luoi tao khoi dap (xanh) va / hoac khoi dao (do) nam giua mat hien trang va mat thiet ke, tach theo duong chenh cao bang 0. - Tung khoi co tham so SN_KhuVuc, SN_Loai, SN_SoHieuO, SN_DienTich, SN_KhoiLuong de loc va lap bang. - Tu tao 2 view 3D (co va khong co dia hinh hien trang trong suot), 2 mat cat qua tam va bang thong ke theo khu vuc, ten bat dau bang \"SN-3D - \"."
+    "version":  "2.0.98",
+    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.0.98/HPCONS-BIM-Setup-2.0.98.exe",
+    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.0.98.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Nut moi \"3D KL san nen tu DWG BOQ\" trong nhom \"San nen \u0026 Dia hinh\": chon ban ve BOQ san nen cua nha thau (DWG / DXF), lenh doc luoi o va cao do tu nhien / thiet ke ghi tren ban ve, tu chia khu vuc, tu dat vao dung vi tri trong model va dung khoi dao (do) / dap (xanh) tung o. Moi khoi ghi ca khoi luong dung lai va khoi luong tren BOQ de doi chieu. - Ca hai lenh 3D san nen (tu Toposolid va tu DWG BOQ) co them: - Bang \"Tong hop khoi luong dao dap\": moi khu vuc mot dong, cot dap va cot dao rieng, dong cuoi la tong toan bo."
 }
