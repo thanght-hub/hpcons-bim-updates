@@ -1,5 +1,5 @@
 {
-    "version":  "2.1.0",
-    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.1.0/HPCONS-BIM-Setup-2.1.0.exe",
-    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.1.0.exe ben duoi, DONG Revit roi chay (can quyen Admin). - SUA LOI file PDF / DXF / HPV mo bang HPCONS BIM Viewer hay \"mat nhan dien app\" (Windows hien HpconsIconFix.exe, icon trang, co luc hoi lai chon app): Chrome / Edge tu go dang ky file cua web app khi cap nhat / dong bo. - Nay Icon Fix dang ky lien ket file RIENG ten \"HPCONS BIM Viewer\" (icon PDF / CAD / BIM rieng) cho PDF, DWG, DXF, IFC, HPV, PSD, PDP, XMind - trinh duyet khong go duoc. Luc mo file tu tim app BIM Viewer trong Chrome / Edge. - Chon app mac dinh 1 lan: cuoi trang cai dat tick \"Chon HPCONS BIM Viewer lam app mac dinh...\" (hoac Cai dat Windows"
+    "version":  "2.1.1",
+    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.1.1/HPCONS-BIM-Setup-2.1.1.exe",
+    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.1.1.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Nut \"Doc theo tim duong\" (tab HPCONS-DESIGNS, panel San nen \u0026 Dia hinh): chon cac san duong (Floor), chon duong tim (Model / Detail Line, nhieu doan) hoac bam ESC de tu do tim tu cac diem Interior cua san. - Che do mac dinh: GIU NGUYEN cao do DAU va CUOI, chia deu toan tuyen i = dH / L - la do doc nho nhat co the khi giu 2 dau. Vuot do doc cho phep thi bao chieu dai tuyen toi thieu can co. Che do khac: giu dau (hoac giu cuoi), ep do doc \u003c= i max. - Bang moc trac doc: them / xoa moc, khoa moc, them moc tai ranh gioi giua cac san; hien do doc tung doan (do = vuot)."
 }
