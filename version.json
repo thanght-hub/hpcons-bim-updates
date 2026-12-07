@@ -1,5 +1,5 @@
 {
-    "version":  "2.0.99",
-    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.0.99/HPCONS-BIM-Setup-2.0.99.exe",
-    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.0.99.exe ben duoi, DONG Revit roi chay (can quyen Admin). - SUA LOI xe 3D va vet banh xe KHONG BAM MAT DUONG (doan doc, model nhieu phase): truoc day cao do do trong view 3D dau tien tim thay - view do khac phase / co phan tu an thi xe va vet banh giu cao do cu, lech toi vai met. Nay cao do lay tu Floor + Toposolid DANG HIEN trong mat bang ve duong dan (dung phase, Design Option chinh, bo phan tu bi an), bo them phan tu bi an tay trong view 3D dang xem; doi sang view 3D khac luc xe dang chay thi xe tu do lai. - CHAY LAI: chon vet banh xe 3D, xe 3D hoac group mo phong (view nao cung duoc) roi bam \"Chay theo duong dan\""
+    "version":  "2.0.100",
+    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.0.100/HPCONS-BIM-Setup-2.0.100.exe",
+    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.0.100.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Nut \"Toposolid theo tiep giap\" (tab HPCONS-DESIGNS, panel San nen \u0026 Dia hinh): chon toposolid can sua roi bam nut, cao do toposolid duoc cap nhat theo mat tren cua cac doi tuong sat mep ngoai: San, Mai, Mong, Toposolid khac (theo thu tu uu tien). - Bien toposolid lay mau theo buoc dat truoc (mac dinh 1000 mm), moi diem do ra ngoai mep toi da 1000 mm; phan ben trong noi suy giua cac mep (luoi 1500 mm). Mep khong co doi tuong tiep giap thi noi suy theo chu vi tu cac mep co. - Mac dinh chi xet doi tuong dang hien trong view (dung phase, an hien); co tuy chon tu chon tay doi tuong tiep giap."
 }
