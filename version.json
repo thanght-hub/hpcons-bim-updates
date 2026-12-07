@@ -1,5 +1,5 @@
 {
-    "version":  "2.0.100",
-    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.0.100/HPCONS-BIM-Setup-2.0.100.exe",
-    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.0.100.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Nut \"Toposolid theo tiep giap\" (tab HPCONS-DESIGNS, panel San nen \u0026 Dia hinh): chon toposolid can sua roi bam nut, cao do toposolid duoc cap nhat theo mat tren cua cac doi tuong sat mep ngoai: San, Mai, Mong, Toposolid khac (theo thu tu uu tien). - Bien toposolid lay mau theo buoc dat truoc (mac dinh 1000 mm), moi diem do ra ngoai mep toi da 1000 mm; phan ben trong noi suy giua cac mep (luoi 1500 mm). Mep khong co doi tuong tiep giap thi noi suy theo chu vi tu cac mep co. - Mac dinh chi xet doi tuong dang hien trong view (dung phase, an hien); co tuy chon tu chon tay doi tuong tiep giap."
+    "version":  "2.1.0",
+    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.1.0/HPCONS-BIM-Setup-2.1.0.exe",
+    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.1.0.exe ben duoi, DONG Revit roi chay (can quyen Admin). - SUA LOI file PDF / DXF / HPV mo bang HPCONS BIM Viewer hay \"mat nhan dien app\" (Windows hien HpconsIconFix.exe, icon trang, co luc hoi lai chon app): Chrome / Edge tu go dang ky file cua web app khi cap nhat / dong bo. - Nay Icon Fix dang ky lien ket file RIENG ten \"HPCONS BIM Viewer\" (icon PDF / CAD / BIM rieng) cho PDF, DWG, DXF, IFC, HPV, PSD, PDP, XMind - trinh duyet khong go duoc. Luc mo file tu tim app BIM Viewer trong Chrome / Edge. - Chon app mac dinh 1 lan: cuoi trang cai dat tick \"Chon HPCONS BIM Viewer lam app mac dinh...\" (hoac Cai dat Windows"
 }
