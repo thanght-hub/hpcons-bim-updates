@@ -1,5 +1,5 @@
 {
-    "version":  "2.1.1",
-    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.1.1/HPCONS-BIM-Setup-2.1.1.exe",
-    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.1.1.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Nut \"Doc theo tim duong\" (tab HPCONS-DESIGNS, panel San nen \u0026 Dia hinh): chon cac san duong (Floor), chon duong tim (Model / Detail Line, nhieu doan) hoac bam ESC de tu do tim tu cac diem Interior cua san. - Che do mac dinh: GIU NGUYEN cao do DAU va CUOI, chia deu toan tuyen i = dH / L - la do doc nho nhat co the khi giu 2 dau. Vuot do doc cho phep thi bao chieu dai tuyen toi thieu can co. Che do khac: giu dau (hoac giu cuoi), ep do doc \u003c= i max. - Bang moc trac doc: them / xoa moc, khoa moc, them moc tai ranh gioi giua cac san; hien do doc tung doan (do = vuot)."
+    "version":  "2.1.2",
+    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.1.2/HPCONS-BIM-Setup-2.1.2.exe",
+    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.1.2.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Nut \"Tach nen giu cao do\" (tab HPCONS-DESIGNS, panel San nen \u0026 Dia hinh): chon san (Floor) hoac Toposolid da sua hinh dang, chon duong cat thang (Model / Detail Line, huong bat ky) -\u003e tach thanh 2 phan, giu nguyen cao do be mat. - Tu them diem tren mep cat theo trac doc cua be mat goc, ve lai cac duong gay, dat lai cao do moi dinh (dinh luon dung tuyet doi), tinh chinh co kiem soat trong thoi gian cho phep (mac dinh 60 s, sai lech 2 mm). - Bao cao: % diem kiem tra lech \u003c= 1 / 2 / 5 mm, lech lon nhat, dien tich \u0026 the tich truoc/sau. Tuy chon xoa ban goc."
 }
