@@ -1,5 +1,5 @@
 {
-    "version":  "2.1.2",
-    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.1.2/HPCONS-BIM-Setup-2.1.2.exe",
-    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.1.2.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Nut \"Tach nen giu cao do\" (tab HPCONS-DESIGNS, panel San nen \u0026 Dia hinh): chon san (Floor) hoac Toposolid da sua hinh dang, chon duong cat thang (Model / Detail Line, huong bat ky) -\u003e tach thanh 2 phan, giu nguyen cao do be mat. - Tu them diem tren mep cat theo trac doc cua be mat goc, ve lai cac duong gay, dat lai cao do moi dinh (dinh luon dung tuyet doi), tinh chinh co kiem soat trong thoi gian cho phep (mac dinh 60 s, sai lech 2 mm). - Bao cao: % diem kiem tra lech \u003c= 1 / 2 / 5 mm, lech lon nhat, dien tich \u0026 the tich truoc/sau. Tuy chon xoa ban goc."
+    "version":  "2.1.3",
+    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.1.3/HPCONS-BIM-Setup-2.1.3.exe",
+    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.1.3.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Bam nut se hien hop tuy chon (nho lua chon cho lan sau): - Vung che nen bam cao do san duong trong file link: bien tren vung che theo cao do san duong sat chan cong trinh (doan doc, doi cao do), cap nhat lai moi lan bam. Lay tu san / Toposolid trong file link, sat mep footprint 01CBD-CTrinh cua chinh cong trinh. File link phai dang hien trong view. Bo chon: vung che phang nhu truoc. - Thay ca vung che nen ve tay dang co trong view (mac dinh tat: giu vung ve tay)."
 }
