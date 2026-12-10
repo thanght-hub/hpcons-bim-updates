@@ -1,5 +1,5 @@
 {
-    "version":  "2.1.3",
-    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.1.3/HPCONS-BIM-Setup-2.1.3.exe",
-    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.1.3.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Bam nut se hien hop tuy chon (nho lua chon cho lan sau): - Vung che nen bam cao do san duong trong file link: bien tren vung che theo cao do san duong sat chan cong trinh (doan doc, doi cao do), cap nhat lai moi lan bam. Lay tu san / Toposolid trong file link, sat mep footprint 01CBD-CTrinh cua chinh cong trinh. File link phai dang hien trong view. Bo chon: vung che phang nhu truoc. - Thay ca vung che nen ve tay dang co trong view (mac dinh tat: giu vung ve tay)."
+    "version":  "2.1.4",
+    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.1.4/HPCONS-BIM-Setup-2.1.4.exe",
+    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.1.4.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Ban 2.1.3: vung che nen bam cao do san duong (nut Mat dung, mat cat chinh) co canh tren khong hien net dam. Ban nay sua lai: canh tren (net giao cat cua nen) hien net \"7\" dam nhu vung ve tay. - Vung da tao bang ban 2.1.3: bam lai nut Mat dung, mat cat chinh (hoac nut Che nen am) de tao lai."
 }
