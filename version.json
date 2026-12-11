@@ -1,5 +1,5 @@
 {
-    "version":  "2.1.7",
-    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.1.7/HPCONS-BIM-Setup-2.1.7.exe",
-    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.1.7.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Chon Phien ban DWG = AutoCAD 2007 ma co gop sheet hoac xu ly theo ho so (Gui MEP / PCCC / quy hoach...) truoc day bao loi va khong ra file. Nay file gop / da xu ly tu luu DWG 2010 (mo bang AutoCAD 2010 tro len, giu chu tieng Viet), hop ket qua bao ro. Xuat tung sheet voi ho so \"Dinh dang goc\" van giu dung DWG 2007 nhu Revit xuat. Cai dat: tai file HPCONS-BIM-Setup-2.1.6.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Footprint hang muc trong file link nho hon cong trinh that (mai hien, tuong bao ra ngoai truc): vung che nay do cao do san duong"
+    "version":  "2.1.8",
+    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.1.8/HPCONS-BIM-Setup-2.1.8.exe",
+    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.1.8.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Truoc day mo 2 Revit thi chi phien mo truoc noi duoc AI, phien sau loi im lang. Nay nut Cong tac MCP bao ro trang thai: \"dang bat\", \"bat - phien 2\", \"cho - phien khac giu\" hoac \"tat\". - Bam Cong tac MCP o phien dang cho: chon \"Chuyen ket noi sang phien nay\" (phien kia nha ket noi, AI van dung server hpcons-revit nhung lam viec tren Revit nay) hoac \"Them phien nay (cong phu)\". - Cau hinh AI \u003e Che do ket noi: \"1 phien\" (mac dinh) hoac \"Nhieu phien\" (moi Revit 1 server: hpcons-revit, hpcons-revit-2...,"
 }
