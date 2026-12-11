@@ -1,5 +1,5 @@
 {
-    "version":  "2.1.5",
-    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.1.5/HPCONS-BIM-Setup-2.1.5.exe",
-    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.1.5.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Hop tuy chon co them o \"Tu dong cap nhat dim, level da co\" (mac dinh bat, nhu truoc). Bo chon: giu nguyen dim truc, level va dim level da co (khong xoa, khong doi, khong giong dau level, khong them elbow), chi tao dim cho truc / level chua co dim. - Cho mat cat di ngang san duong trong file link (ke ca khe giua 2 nha), vung che nay bam dung mat tren san duong, khong con tut xuong cote nen duong. Bam lai nut tren mat cat de cap nhat."
+    "version":  "2.1.6",
+    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.1.6/HPCONS-BIM-Setup-2.1.6.exe",
+    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.1.6.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Footprint hang muc trong file link nho hon cong trinh that (mai hien, tuong bao ra ngoai truc): vung che nay do cao do san duong ngoai chan tuong that, khong con di ngang tren nen +20 duoi mai hien. - Footprint cua hang muc ben canh (sat nha, chong len tuong) khong con bi nhan nham la cong trinh minh. - Bam lai nut Mat dung, mat cat chinh (hoac Che nen am) tren view de cap nhat."
 }
