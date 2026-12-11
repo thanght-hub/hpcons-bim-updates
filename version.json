@@ -1,5 +1,5 @@
 {
-    "version":  "2.1.6",
-    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.1.6/HPCONS-BIM-Setup-2.1.6.exe",
-    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.1.6.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Footprint hang muc trong file link nho hon cong trinh that (mai hien, tuong bao ra ngoai truc): vung che nay do cao do san duong ngoai chan tuong that, khong con di ngang tren nen +20 duoi mai hien. - Footprint cua hang muc ben canh (sat nha, chong len tuong) khong con bi nhan nham la cong trinh minh. - Bam lai nut Mat dung, mat cat chinh (hoac Che nen am) tren view de cap nhat."
+    "version":  "2.1.7",
+    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.1.7/HPCONS-BIM-Setup-2.1.7.exe",
+    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.1.7.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Chon Phien ban DWG = AutoCAD 2007 ma co gop sheet hoac xu ly theo ho so (Gui MEP / PCCC / quy hoach...) truoc day bao loi va khong ra file. Nay file gop / da xu ly tu luu DWG 2010 (mo bang AutoCAD 2010 tro len, giu chu tieng Viet), hop ket qua bao ro. Xuat tung sheet voi ho so \"Dinh dang goc\" van giu dung DWG 2007 nhu Revit xuat. Cai dat: tai file HPCONS-BIM-Setup-2.1.6.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Footprint hang muc trong file link nho hon cong trinh that (mai hien, tuong bao ra ngoai truc): vung che nay do cao do san duong"
 }
