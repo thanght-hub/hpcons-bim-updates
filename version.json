@@ -1,5 +1,5 @@
 {
-    "version":  "2.1.8",
-    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.1.8/HPCONS-BIM-Setup-2.1.8.exe",
-    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.1.8.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Truoc day mo 2 Revit thi chi phien mo truoc noi duoc AI, phien sau loi im lang. Nay nut Cong tac MCP bao ro trang thai: \"dang bat\", \"bat - phien 2\", \"cho - phien khac giu\" hoac \"tat\". - Bam Cong tac MCP o phien dang cho: chon \"Chuyen ket noi sang phien nay\" (phien kia nha ket noi, AI van dung server hpcons-revit nhung lam viec tren Revit nay) hoac \"Them phien nay (cong phu)\". - Cau hinh AI \u003e Che do ket noi: \"1 phien\" (mac dinh) hoac \"Nhieu phien\" (moi Revit 1 server: hpcons-revit, hpcons-revit-2...,"
+    "version":  "2.1.9",
+    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.1.9/HPCONS-BIM-Setup-2.1.9.exe",
+    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.1.9.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Mo bao nhieu Revit cung duoc: AI chi can 1 server hpcons-revit, khong phai khai bao hpcons-revit-2, -3... nua. - Hoi AI \"liet ke cac phien Revit\" (tool list_revit_sessions) de xem file, view dang mo cua tung Revit; noi ten file de AI lam dung file do. - Lenh doc (xem thong tin, loc phan tu...) tu dung file vua chon, chua chon thi dung Revit dang o cua so truoc. - Lenh sua mo hinh (chay code, xoa, di chuyen, tao...) khi mo tu 2 Revit thi AI BAT BUOC ghi ro file, tranh sua nham. - Moi ket qua AI nhan duoc deu ghi ten file Revit da chay."
 }
