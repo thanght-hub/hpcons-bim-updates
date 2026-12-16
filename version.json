@@ -1,5 +1,5 @@
 {
-    "version":  "2.1.10",
-    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.1.10/HPCONS-BIM-Setup-2.1.10.exe",
-    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.1.10.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Hop thoai co them nhom \"Be mat nen co\": tick \"Cap nhat be mat, do doc nen co BAM THEO cao do nen duong xung quanh\" -\u003e floor co tao ra tu Shape Edit: moi dinh bien lay cao do diem mat duong gan nhat, co doc theo duong. - Chinh duoc: kieu floor nen duong (ten chua, mac dinh GTSBai;TienCanCT), co cao/thap hon mat duong (mm), ban kinh tim duong (m, dinh xa hon giu nguyen). - Tuy chon \"Hien thi net giao cat tren nen co\" (Floors: Folding Lines / Split Lines). Mac dinh AN. View bi View Template"
+    "version":  "2.1.11",
+    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.1.11/HPCONS-BIM-Setup-2.1.11.exe",
+    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.1.11.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Bam nut Dat Cay Xanh khi dang o view 3D: hop thoai mo che do \"VIEW 3D: cap nhat nen co co san\" (truoc day bao loi phai mo mat bang). Bam \"Chi cap nhat nen co co san\" -\u003e cap nhat be mat/do doc theo nen duong + an/hien net giao cat ngay trong view 3D do (floor co dang chon, khong chon thi moi floor co dang thay trong view 3D). Tao floor moi bang click van can mo mat bang. - Sua hop thoai bi cat mat danh sach nguon ranh tren man hinh thap / phong chu 125-150%: nay tu co theo man hinh va cuon duoc. Cai dat: tai file HPCONS-BIM-Setup-2.1.10.exe ben duoi, DONG Revit roi chay (can quyen Admin)."
 }
