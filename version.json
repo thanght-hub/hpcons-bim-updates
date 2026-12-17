@@ -1,5 +1,5 @@
 {
-    "version":  "2.1.11",
-    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.1.11/HPCONS-BIM-Setup-2.1.11.exe",
-    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.1.11.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Bam nut Dat Cay Xanh khi dang o view 3D: hop thoai mo che do \"VIEW 3D: cap nhat nen co co san\" (truoc day bao loi phai mo mat bang). Bam \"Chi cap nhat nen co co san\" -\u003e cap nhat be mat/do doc theo nen duong + an/hien net giao cat ngay trong view 3D do (floor co dang chon, khong chon thi moi floor co dang thay trong view 3D). Tao floor moi bang click van can mo mat bang. - Sua hop thoai bi cat mat danh sach nguon ranh tren man hinh thap / phong chu 125-150%: nay tu co theo man hinh va cuon duoc. Cai dat: tai file HPCONS-BIM-Setup-2.1.10.exe ben duoi, DONG Revit roi chay (can quyen Admin)."
+    "version":  "2.1.12",
+    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.1.12/HPCONS-BIM-Setup-2.1.12.exe",
+    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.1.12.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Cau hinh AI \u003e \"Huong dan co hinh \u0026 cong cu khac\" \u003e \"Xem huong dan co hinh (12 trang)\": bat MCP, che do ket noi, cau hinh Claude Desktop / Claude Code / ChatGPT Desktop / Codex / Cursor / VS Code / Gemini CLI, chon phien Revit, xu ly loi. - Menu Claude (Desktop / Code) va menu Che do ket noi co nut mo thang trang huong dan tuong ung. - Chuyen trang bang nut Truoc / Sau hoac phim mui ten; nut \"Luu anh...\" de luu trang dang xem gui cho dong nghiep. Cai dat: tai file HPCONS-BIM-Setup-2.1.11.exe ben duoi, DONG Revit roi chay (can quyen Admin)."
 }
