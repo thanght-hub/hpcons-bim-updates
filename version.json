@@ -1,5 +1,5 @@
 {
-    "version":  "2.1.13",
-    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.1.13/HPCONS-BIM-Setup-2.1.13.exe",
-    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.1.13.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Nhan mau DANG BAT (xanh) / DANG TAT (do) va nhan CHE DO: HUB / 1 PHIEN / NHIEU PHIEN o dau hop thoai. - The thong tin tieng Viet co dau: phien nay, Hub (dang chay / chua chay), server, cong, so tool, phien Revit khac. - Muc Ung dung AI: cham mau cho Claude Desktop, Claude Code, ChatGPT/Codex, Bridge (xanh = san sang, cam = chua cau hinh). - Cac nut chuc nang dang the tach biet; ben phai la anh huong dan doi theo nut dang chon - bam anh hoac F1 de xem du 12 trang. Cai dat: tai file HPCONS-BIM-Setup-2.1.12.exe ben duoi, DONG Revit roi chay (can quyen Admin)."
+    "version":  "2.1.14",
+    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.1.14/HPCONS-BIM-Setup-2.1.14.exe",
+    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.1.14.exe ben duoi, DONG Revit roi chay (can quyen Admin). - File .hpv xuat tu ban nay mang theo toa do chung cua du an (Survey Point / Shared Coordinates, vi du VN2000): vi tri va cao do khao sat cua goc du an, ten he toa do dang dung. - Tren HPCONS BIM Viewer, cong cu Cao do diem co them goc \"Khao sat / VN2000\": ghi thang cao do khao sat (vi du +/-0.000 du an = +8.240 VN2000) ca tren view 3D va ban ve 2D, khong can nhap tay. - File .hpv xuat bang ban cu van mo binh thuong; muon dung goc VN2000 thi xuat lai, hoac nhap tay so tren web."
 }
