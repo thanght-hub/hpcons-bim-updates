@@ -1,5 +1,5 @@
 {
-    "version":  "2.1.15",
-    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.1.15/HPCONS-BIM-Setup-2.1.15.exe",
-    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.1.15.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Them muc \"Bo sheet\" dung chung voi print set cua hop Print / Export PDF: chon bo la tick ngay cac sheet cua bo. - Cac nut Luu / Nhan ban / Tao moi / Sua ten / Xoa. Doi tick ma chua luu thi hop thoai bao va hoi lai truoc khi xuat. - Nut \"Sua ten\" truoc day luon bao loi, nay doi ten duoc. - Luu / tao / xoa bo roi bam Huy: thay doi duoc giu lai (truoc day bi mat). Cai dat: tai file HPCONS-BIM-Setup-2.1.14.exe ben duoi, DONG Revit roi chay (can quyen Admin)."
+    "version":  "2.1.16",
+    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.1.16/HPCONS-BIM-Setup-2.1.16.exe",
+    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.1.16.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Khi xuat, addin tu bo luoi thua cua cac thanh dai (xa go, ong, lan can). Hinh lech toi da 0,5 mm. - Thu voi file tong the co 8 link: 101 MB con khoang 36 MB, thoi gian xuat them khoang 20 giay tren may manh. - So sanh phien ban tren web van dung giua file xuat bang ban cu va ban moi. - Muon file cu nhe hon thi xuat lai bang ban nay. Cai dat: tai file HPCONS-BIM-Setup-2.1.15.exe ben duoi, DONG Revit roi chay (can quyen Admin)."
 }
