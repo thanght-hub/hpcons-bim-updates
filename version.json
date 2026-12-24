@@ -1,5 +1,5 @@
 {
-    "version":  "2.1.14",
-    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.1.14/HPCONS-BIM-Setup-2.1.14.exe",
-    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.1.14.exe ben duoi, DONG Revit roi chay (can quyen Admin). - File .hpv xuat tu ban nay mang theo toa do chung cua du an (Survey Point / Shared Coordinates, vi du VN2000): vi tri va cao do khao sat cua goc du an, ten he toa do dang dung. - Tren HPCONS BIM Viewer, cong cu Cao do diem co them goc \"Khao sat / VN2000\": ghi thang cao do khao sat (vi du +/-0.000 du an = +8.240 VN2000) ca tren view 3D va ban ve 2D, khong can nhap tay. - File .hpv xuat bang ban cu van mo binh thuong; muon dung goc VN2000 thi xuat lai, hoac nhap tay so tren web."
+    "version":  "2.1.15",
+    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.1.15/HPCONS-BIM-Setup-2.1.15.exe",
+    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.1.15.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Them muc \"Bo sheet\" dung chung voi print set cua hop Print / Export PDF: chon bo la tick ngay cac sheet cua bo. - Cac nut Luu / Nhan ban / Tao moi / Sua ten / Xoa. Doi tick ma chua luu thi hop thoai bao va hoi lai truoc khi xuat. - Nut \"Sua ten\" truoc day luon bao loi, nay doi ten duoc. - Luu / tao / xoa bo roi bam Huy: thay doi duoc giu lai (truoc day bi mat). Cai dat: tai file HPCONS-BIM-Setup-2.1.14.exe ben duoi, DONG Revit roi chay (can quyen Admin)."
 }
