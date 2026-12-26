@@ -1,5 +1,5 @@
 {
-    "version":  "2.1.18",
-    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.1.18/HPCONS-BIM-Setup-2.1.18.exe",
-    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.1.18.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Nut \"An net gay\" va \"Hien net gay\": tat / bat net gay tren mat nen (Floor, Toposolid) o view 2D va 3D. - Chon pham vi: tat ca view, chi 3D, chi 2D hoac view dang mo. Khong doi hinh dang, cao do nen. - Nut \"Doi ve goc\" (nhom Trien khai chi tiet) nay la \"Dat lai toa do goc\", nam o nhom Trien khai tong the. - Cach dung khong doi. Cai dat: tai file HPCONS-BIM-Setup-2.1.17.exe ben duoi, DONG Revit roi chay (can quyen Admin)."
+    "version":  "2.1.19",
+    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.1.19/HPCONS-BIM-Setup-2.1.19.exe",
+    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.1.19.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Bang can bang dat tinh dien tich chiem dat theo hinh chieu bang. Addin tu tinh he so doc cua tung san khi ve san, sua bien, sua doc, doi loai san; khong can bam nut. - Nut \"He so doc san\": xem san nao dang doc (mat doc -\u003e chiem dat) va tinh lai ca file. - San trong group co nhieu ban: sua trong Edit Group, Finish xong moi ban deu dung. - File dung chung (workshared): luc mo file addin khong tu ghi, bam nut de muon san va ghi. - File chua co bang: vao Insert \u003e Insert from File \u003e Insert Views from File, lay bang tu file mau."
 }
