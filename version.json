@@ -1,5 +1,5 @@
 {
-    "version":  "2.1.17",
-    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.1.17/HPCONS-BIM-Setup-2.1.17.exe",
-    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.1.17.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Chuot phai file Word / Excel / PowerPoint, chon \"Open with\" se co san HPCONS BIM Viewer. - App mac dinh giu nguyen: bam dup van mo bang Word / Excel / PowerPoint. - Mo HPCONS BIM Viewer mot lan (khoang 10 giay) de Chrome / Edge nhan ban moi truoc khi dung. - Ban nay chi cap nhat HPCONS Icon Fix 3.1.1, khong doi addin Revit. Cai dat: tai file HPCONS-BIM-Setup-2.1.16.exe ben duoi, DONG Revit roi chay (can quyen Admin)."
+    "version":  "2.1.18",
+    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.1.18/HPCONS-BIM-Setup-2.1.18.exe",
+    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.1.18.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Nut \"An net gay\" va \"Hien net gay\": tat / bat net gay tren mat nen (Floor, Toposolid) o view 2D va 3D. - Chon pham vi: tat ca view, chi 3D, chi 2D hoac view dang mo. Khong doi hinh dang, cao do nen. - Nut \"Doi ve goc\" (nhom Trien khai chi tiet) nay la \"Dat lai toa do goc\", nam o nhom Trien khai tong the. - Cach dung khong doi. Cai dat: tai file HPCONS-BIM-Setup-2.1.17.exe ben duoi, DONG Revit roi chay (can quyen Admin)."
 }
