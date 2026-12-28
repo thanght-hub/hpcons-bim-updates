@@ -1,5 +1,5 @@
 {
-    "version":  "2.1.20",
-    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.1.20/HPCONS-BIM-Setup-2.1.20.exe",
-    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.1.20.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Nut \"He so doc san\" nay la \"Bang can bang dat\". - Bam nut de tao hai bang trong file dang mo: bang can bang dat (moi nhom dat mot dong) va bang chi tiet can bang dat (moi hang muc mot dong). Khong can chen bang tu file mau nua. - Dien tich chiem dat tinh theo hinh chieu bang. Bang moi lay Phase theo bang co cau su dung dat co san. Undo mot lan la bo het. - Dung cho file lap tu file mau tong the cua cong ty. File da co bang thi nut mo bang ra, hoac tinh lai he so doc. - San co canh cong (bo goc, duong cong), ca san phang, co the bi bo qua va hien 0.00 trong bang. Nay tinh dung."
+    "version":  "2.1.21",
+    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.1.21/HPCONS-BIM-Setup-2.1.21.exe",
+    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.1.21.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Moi: bang tong hop co cot muc quy dinh cua khu cong nghiep / quy chuan va dong ghi chu cong trinh khong tinh mat do. - Moi: bang noi suy mat do toi da theo chieu cao trung binh Htb (Bang 2.4 QCXDVN 01:2008/BXD). So trong hai bang tu cap nhat khi sua san. - \"BANG CAN BANG DAT\" doi ten thanh \"BANG TONG HOP CHUC NANG SU DUNG DAT QUY HOACH\", \"CHIEM DAT\" thanh \"DIEN TICH DAT\". - Moi bang co du 4 ban 0Viet, 1Trung, 2Dai, 3Anh. - File da co bang cu: bam nut, chon \"Cap nhat bang da co\". Bang tren to giu nguyen vi tri."
 }
