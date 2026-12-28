@@ -1,5 +1,5 @@
 {
-    "version":  "2.1.21",
-    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.1.21/HPCONS-BIM-Setup-2.1.21.exe",
-    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.1.21.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Moi: bang tong hop co cot muc quy dinh cua khu cong nghiep / quy chuan va dong ghi chu cong trinh khong tinh mat do. - Moi: bang noi suy mat do toi da theo chieu cao trung binh Htb (Bang 2.4 QCXDVN 01:2008/BXD). So trong hai bang tu cap nhat khi sua san. - \"BANG CAN BANG DAT\" doi ten thanh \"BANG TONG HOP CHUC NANG SU DUNG DAT QUY HOACH\", \"CHIEM DAT\" thanh \"DIEN TICH DAT\". - Moi bang co du 4 ban 0Viet, 1Trung, 2Dai, 3Anh. - File da co bang cu: bam nut, chon \"Cap nhat bang da co\". Bang tren to giu nguyen vi tri."
+    "version":  "2.1.22",
+    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.1.22/HPCONS-BIM-Setup-2.1.22.exe",
+    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.1.22.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Ban 1Trung ra chu gian the, 3Anh ra tieng Anh, 2Dai giu chu phon the. Truoc day ca ba ban hien chung mot chu. - Addin dien san ban dich cho cac ten trong file mau. Doc lai va sua ngay trong bang: chu da sua duoc giu. - Doi ten hang muc thi ban dich doi theo. Ten chua co ban dich thi de trong va bao khi bam nut. - File da co bang: bam nut, chon \"Cap nhat bang da co\". So lieu, dinh dang va vi tri tren to giu nguyen. - File dung chung (workshared): khong con mat ca lan cap nhat khi nguoi khac dang giu mot bang, hoac vua sua san ma minh chua Reload Latest."
 }
