@@ -1,5 +1,5 @@
 {
-    "version":  "2.1.22",
-    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.1.22/HPCONS-BIM-Setup-2.1.22.exe",
-    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.1.22.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Ban 1Trung ra chu gian the, 3Anh ra tieng Anh, 2Dai giu chu phon the. Truoc day ca ba ban hien chung mot chu. - Addin dien san ban dich cho cac ten trong file mau. Doc lai va sua ngay trong bang: chu da sua duoc giu. - Doi ten hang muc thi ban dich doi theo. Ten chua co ban dich thi de trong va bao khi bam nut. - File da co bang: bam nut, chon \"Cap nhat bang da co\". So lieu, dinh dang va vi tri tren to giu nguyen. - File dung chung (workshared): khong con mat ca lan cap nhat khi nguoi khac dang giu mot bang, hoac vua sua san ma minh chua Reload Latest."
+    "version":  "2.1.23",
+    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.1.23/HPCONS-BIM-Setup-2.1.23.exe",
+    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.1.23.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Sua loi bam dup file PDF / DWG / DXF / HPV / IFC thi Windows hoi \"Select an app to open this file\" du da dat HPCONS BIM Viewer lam mac dinh. - Nguyen nhan: Chrome xoa mat chuong trinh mo file moi khi app web cap nhat danh sach loai file. Nay Chrome khong con dung toi chuong trinh nay, va neu mat thi tu chep lai. - Them bieu tuong rieng cho file CAD 3D (STEP, IGES, BREP) va mo hinh 3D (glTF, OBJ, FBX, STL). File da co app khac mo thi giu nguyen app do. - File anh: them HPCONS BIM Viewer vao \"Open with\", giu nguyen app xem anh mac dinh. - Addin Revit khong doi so voi v2.1.22."
 }
