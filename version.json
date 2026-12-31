@@ -1,5 +1,5 @@
 {
-    "version":  "2.1.25",
-    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.1.25/HPCONS-BIM-Setup-2.1.25.exe",
-    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.1.25.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Sua loi xuat nhieu sheet voi kieu ten \"Kieu Revit\" va \"Ghi de\" chi con lai 1 file DWG. Nay moi sheet mot file, ten giong Revit: Tien to-Sheet - A101 - Ten sheet.dwg. - Bo tick \"Gop view tren sheet\": file sheet nay dung la sheet co khung ten, kem du file xref va anh. Truoc day lay nham file mat bang. Khi gui nho gui ca thu muc, khong doi ten xref. - Ho so Gui MEP / PCCC / Quy hoach nay loc ca cac file xref. - Tick \"Giu file .pcp\" khong con lam mat file DWG. - Nen kiem tra lai cac file da xuat truoc day bang cach bo tick \"Gop view tren sheet\"."
+    "version":  "2.1.26",
+    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.1.26/HPCONS-BIM-Setup-2.1.26.exe",
+    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.1.26.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Nhom Export chi con 1 nut, mo cua so 3 tab: PDF + CAD + HPV, AutoCAD (DWG), BIM Viewer (HPV). Danh sach ban ve va noi luu dung chung cho ca 3 tab. - Chon noi luu bang hop Save As kieu Explorer, doi duoc ca thu muc va ten file. - Dong \"Tao ra\" cho biet truoc se co nhung file nao. Tu lay lai lua chon da dung o nut Xuat AutoCAD cu. - Luu y: tab AutoCAD xuat tu 2 ban ve tro len thi cac file DWG nam trong thu muc con mang ten file. - Cac addin khac khong doi so voi v2.1.25."
 }
