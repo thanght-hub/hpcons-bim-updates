@@ -1,5 +1,5 @@
 {
-    "version":  "2.1.24",
-    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.1.24/HPCONS-BIM-Setup-2.1.24.exe",
-    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.1.24.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Moi: nut \"Xuat PDF + CAD + HPV\" trong menu Export. Chon mot bo Selected views/sheets da luu, tick PDF / CAD / HPV, chon mot thu muc, bam mot lan ra du cac dinh dang. - PDF gop mot file theo dung thu tu cua bo. CAD moi sheet mot file DWG. HPV la goi mo bang HPCONS BIM Viewer. - Mot dinh dang bi loi thi cac dinh dang con lai van xuat; cuoi cung co bang tong ket va danh sach loi. - Hop thoai nho lua chon cua lan xuat truoc. - Cac nut Export cu va cac addin khac khong doi so voi v2.1.23."
+    "version":  "2.1.25",
+    "url":  "https://github.com/thanght-hub/hpcons-bim-updates/releases/download/bim-v2.1.25/HPCONS-BIM-Setup-2.1.25.exe",
+    "notes":  "Cai dat: tai file HPCONS-BIM-Setup-2.1.25.exe ben duoi, DONG Revit roi chay (can quyen Admin). - Sua loi xuat nhieu sheet voi kieu ten \"Kieu Revit\" va \"Ghi de\" chi con lai 1 file DWG. Nay moi sheet mot file, ten giong Revit: Tien to-Sheet - A101 - Ten sheet.dwg. - Bo tick \"Gop view tren sheet\": file sheet nay dung la sheet co khung ten, kem du file xref va anh. Truoc day lay nham file mat bang. Khi gui nho gui ca thu muc, khong doi ten xref. - Ho so Gui MEP / PCCC / Quy hoach nay loc ca cac file xref. - Tick \"Giu file .pcp\" khong con lam mat file DWG. - Nen kiem tra lai cac file da xuat truoc day bang cach bo tick \"Gop view tren sheet\"."
 }
